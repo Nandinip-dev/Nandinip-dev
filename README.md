@@ -4,16 +4,19 @@
 
 I build intelligent AI agents and Generative AI solutions that transform complex problems into smart, automated, and impactful real-world applications.
 
-[![Projects](https://img.shields.io/badge/Projects-7C3AED?style=for-the-badge)](#projects)
-[![Quiz](https://img.shields.io/badge/Quiz-2563EB?style=for-the-badge)](#quiz)
+[![Projects](https://img.shields.io/badge/Explore_Projects-6D28D9?style=for-the-badge)](#projects)
+[![Tech Stack](https://img.shields.io/badge/Tech_Stack-0F766E?style=for-the-badge)](#tech-stack)
+[![Quiz](https://img.shields.io/badge/Take_the_Quiz-1D4ED8?style=for-the-badge)](#quiz)
+[![Contact](https://img.shields.io/badge/Get_in_Touch-334155?style=for-the-badge)](#contact)
 
 ## Projects
 
-### InvoiceGuard
+### 01 · InvoiceGuard
 
 InvoiceGuard is an AI-powered accounts receivable agent. It connects to Odoo, finds overdue invoices, creates reminder drafts with Google Gemini, and sends them for human approval through a web app or Telegram before email delivery.
 
-[Live demo](https://invoiceguard.rajnandinipardeshi02.workers.dev/) · [Code](https://github.com/Nandinip-dev/InvoiceGuard)
+[![Open InvoiceGuard](https://img.shields.io/badge/Live_Demo-6D28D9?style=for-the-badge&logo=cloudflare&logoColor=white)](https://invoiceguard.rajnandinipardeshi02.workers.dev/)
+[![View source](https://img.shields.io/badge/Source_Code-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandinip-dev/InvoiceGuard)
 
 <details>
 <summary>See how it works</summary>
@@ -22,16 +25,20 @@ InvoiceGuard scans overdue invoices and applies privacy and security guardrails 
 
 </details>
 
-<details>
-<summary>NeuroRoute</summary>
+---
 
-NeuroRoute is an adaptive AI inference system that estimates question complexity, chooses models and tools, checks confidence, and escalates only when needed. It is connected to a full HR management application named SpectoV HR.
+### 02 · NeuroRoute
 
-**Built with:** Python, React, FastAPI, structured model routing, SQL, retrieval and confidence checks.
+An adaptive AI inference system that estimates question complexity, chooses models and tools, checks confidence, and escalates when needed. It powers AI features in SpectoV HR.
 
-[Live demo](https://neuroroute.rajnandinipardeshi02.workers.dev/) · [Code](https://github.com/Nandinip-dev/NeuroRoute)
+**Highlights:** Adaptive model routing · Tool and retrieval planning · Confidence checks · Escalation
 
-</details>
+[![Open NeuroRoute](https://img.shields.io/badge/Launch_NeuroRoute-0F766E?style=for-the-badge&logo=cloudflare&logoColor=white)](https://neuroroute.rajnandinipardeshi02.workers.dev/)
+[![View source](https://img.shields.io/badge/Source_Code-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandinip-dev/NeuroRoute)
+
+**Built with:** Python · React · FastAPI · SQL · Retrieval and confidence checks
+
+---
 
 ### Other projects
 
@@ -109,4 +116,3 @@ NovaBike-RAG-Chatbot is a command-line RAG prototype for PDF documents. It loads
 ## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nandinip-dev)
-[![InvoiceGuard Demo](https://img.shields.io/badge/InvoiceGuard_Demo-7C3AED?style=for-the-badge)](https://invoiceguard.rajnandinipardeshi02.workers.dev/)
