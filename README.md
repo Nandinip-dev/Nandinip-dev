@@ -6,7 +6,6 @@ I build intelligent AI agents and Generative AI solutions that transform complex
 
 [![Projects](https://img.shields.io/badge/Projects-7C3AED?style=for-the-badge)](#projects)
 [![Quiz](https://img.shields.io/badge/Quiz-2563EB?style=for-the-badge)](#quiz)
-[![Play](https://img.shields.io/badge/Play-0891B2?style=for-the-badge)](#play)
 
 ## Projects
 
@@ -23,8 +22,6 @@ InvoiceGuard scans overdue invoices and applies privacy and security guardrails 
 
 </details>
 
-### Other projects
-
 <details>
 <summary>NeuroRoute</summary>
 
@@ -32,9 +29,11 @@ NeuroRoute is an adaptive AI inference system that estimates question complexity
 
 **Built with:** Python, React, FastAPI, structured model routing, SQL, retrieval and confidence checks.
 
-[Code](https://github.com/Nandinip-dev/NeuroRoute)
+[Live demo](https://neuroroute.rajnandinipardeshi02.workers.dev/) · [Code](https://github.com/Nandinip-dev/NeuroRoute)
 
 </details>
+
+### Other projects
 
 <details>
 <summary>IntelliRoute</summary>
@@ -93,20 +92,6 @@ NovaBike-RAG-Chatbot is a command-line RAG prototype for PDF documents. It loads
 ❌ Incorrect. InvoiceGuard focuses on overdue-invoice monitoring, draft creation and approved email delivery.
 
 </details>
-
-## Play
-
-<!-- TTT:START -->
-
-| | 1 | 2 | 3 |
-|---|---|---|---|
-| A | O | X | [Play A3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CA3&body=Just%20click%20Create%20to%20play) |
-| B | [Play B1](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CB1&body=Just%20click%20Create%20to%20play) | [Play B2](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CB2&body=Just%20click%20Create%20to%20play) | [Play B3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CB3&body=Just%20click%20Create%20to%20play) |
-| C | [Play C1](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CC1&body=Just%20click%20Create%20to%20play) | [Play C2](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CC2&body=Just%20click%20Create%20to%20play) | [Play C3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CC3&body=Just%20click%20Create%20to%20play) |
-
-**Can you be the first to beat the bot?**
-
-<!-- TTT:END -->
 
 ## Tech stack
 
