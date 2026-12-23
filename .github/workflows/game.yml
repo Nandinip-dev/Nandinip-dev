@@ -1,0 +1,54 @@
+name: Play tic-tac-toe
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-tic-tac-toe
+  cancel-in-progress: false
+
+jobs:
+  play:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Apply open moves
+        run: node scripts/game.mjs issues
+
+      - name: Render board
+        run: node scripts/game.mjs render
+
+      - name: Commit and push
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/state.json
+          if git diff --cached --quiet; then
+            git add README.md data/state.json
+          else
+            git commit -m "Update tic-tac-toe board"
+          fi
+          git pull --rebase
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase
+          done
+          exit 1
+
+      - name: Reply and close moves
+        run: node scripts/game.mjs reply

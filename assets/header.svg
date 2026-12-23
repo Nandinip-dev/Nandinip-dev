@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rajnandini Pardeshi profile introduction</title>
+  <desc id="desc">Aspiring AI Engineer and Generative AI Developer based in Pune, India, building intelligent AI agents and Generative AI solutions.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bg { fill: #F8FAFC; stroke: #CBD5E1; stroke-width: 2; }
+    .eyebrow { fill: #475569; font: 700 20px Arial, sans-serif; letter-spacing: 3px; }
+    .name { fill: #0F172A; font: 800 62px Arial, sans-serif; }
+    .role { fill: #334155; font: 700 28px Arial, sans-serif; }
+    .line { fill: #475569; font: 500 22px Arial, sans-serif; }
+    .accent { fill: url(#accent); }
+    .orb { fill: none; stroke: #7C3AED; stroke-width: 3; opacity: .35; }
+    .show { opacity: 0; transform: translateY(12px); animation: reveal .8s ease-out forwards; }
+    .name { animation-delay: .12s; }
+    .role { animation-delay: .28s; }
+    .line { animation-delay: .44s; }
+    .orb-a { transform-origin: 1000px 180px; animation: rotate 3.2s ease-in-out 1 forwards; }
+    @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+    @keyframes rotate { from { transform: rotate(-18deg) scale(.9); } to { transform: rotate(0) scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .show, .orb-a { animation: none; }
+      .show { opacity: 1; transform: none; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0F172A; stroke: #334155; }
+      .eyebrow, .line { fill: #CBD5E1; }
+      .name { fill: #F8FAFC; }
+      .role { fill: #A5B4FC; }
+      .orb { stroke: #A78BFA; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="1198" height="358" rx="24"/>
+  <circle class="orb orb-a" cx="1000" cy="180" r="118"/>
+  <circle class="accent" cx="1000" cy="180" r="78"/>
+  <circle fill="#FFFFFF" opacity=".16" cx="974" cy="154" r="28"/>
+  <rect class="accent" x="70" y="55" width="88" height="8" rx="4"/>
+  <text class="eyebrow show" x="70" y="105">HELLO, I'M</text>
+  <text class="name show" x="70" y="178">Rajnandini Pardeshi</text>
+  <text class="role show" x="70" y="226">Aspiring AI Engineer &amp; Generative AI Developer</text>
+  <text class="line show" x="70" y="278">Pune, India · I build intelligent AI agents and Generative AI solutions.</text>
+</svg>
