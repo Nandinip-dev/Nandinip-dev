@@ -100,7 +100,7 @@ NovaBike-RAG-Chatbot is a command-line RAG prototype for PDF documents. It loads
 
 | | 1 | 2 | 3 |
 |---|---|---|---|
-| A | [Play A1](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CA1&body=Just%20click%20Create%20to%20play) | [Play A2](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CA2&body=Just%20click%20Create%20to%20play) | [Play A3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CA3&body=Just%20click%20Create%20to%20play) |
+| A | O | X | [Play A3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CA3&body=Just%20click%20Create%20to%20play) |
 | B | [Play B1](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CB1&body=Just%20click%20Create%20to%20play) | [Play B2](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CB2&body=Just%20click%20Create%20to%20play) | [Play B3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CB3&body=Just%20click%20Create%20to%20play) |
 | C | [Play C1](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CC1&body=Just%20click%20Create%20to%20play) | [Play C2](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CC2&body=Just%20click%20Create%20to%20play) | [Play C3](https://github.com/Nandinip-dev/Nandinip-dev/issues/new?title=ttt%7Cmove%7CC3&body=Just%20click%20Create%20to%20play) |
 
